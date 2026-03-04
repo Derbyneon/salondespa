@@ -1,0 +1,99 @@
+{
+  "@@locale": "en",
+  "appName": "Bold Beauty Lounge",
+  "tagline": "Your wellness oasis",
+  "viewServices": "View Services",
+  "services": "Services",
+  "home": "Home",
+  "bookings": "Bookings",
+  "myBookings": "My Bookings",
+  "settings": "Settings",
+  "serviceDetail": "Service Detail",
+  "duration": "Duration",
+  "price": "Price",
+  "minutes": "{count} min",
+  "@minutes": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "currency": "{amount} dh",
+  "@currency": {
+    "placeholders": {
+      "amount": {"type": "int"}
+    }
+  },
+  "bookNow": "Book Now",
+  "reserve": "Reserve",
+  "selectDate": "Select a date",
+  "selectTime": "Select a time slot",
+  "availableSlots": "Available Slots",
+  "confirm": "Confirm",
+  "confirmBooking": "Confirm Booking",
+  "bookingConfirmed": "Booking confirmed successfully!",
+  "bookingSummary": "Booking Summary",
+  "noBookings": "No bookings yet",
+  "noBookingsSubtitle": "Book your first spa experience!",
+
+  "login": "Login",
+  "register": "Register",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "fullName": "Full Name",
+  "forgotPassword": "Forgot Password?",
+  "noAccount": "Don't have an account?",
+  "alreadyHaveAccount": "Already have an account?",
+  "createAccount": "Create Account",
+  "logout": "Log Out",
+  "logoutConfirm": "Are you sure you want to log out?",
+  "cancel": "Cancel",
+  "continueWithoutAccount": "Continue without account",
+
+  "accountPromptTitle": "Save your booking?",
+  "accountPromptMessage": "Create an account to keep your bookings safe. Otherwise, they will be saved locally and may be lost if you uninstall the app.",
+
+  "passwordResetSent": "Password reset email sent!",
+  "weakPassword": "Password is too weak",
+  "emailInUse": "This email is already in use",
+  "invalidEmail": "Invalid email address",
+  "passwordMismatch": "Passwords do not match",
+  "fieldRequired": "This field is required",
+  "loginFailed": "Login failed. Please check your credentials.",
+  "registrationFailed": "Registration failed. Please try again.",
+
+  "resetPasswordTitle": "Reset Password",
+  "resetPasswordSubtitle": "Enter your email address to receive a password reset link.",
+  "sendResetLink": "Send Reset Link",
+  "backToLogin": "Back to Login",
+
+  "theme": "Theme",
+  "darkMode": "Dark Mode",
+  "language": "Language",
+  "account": "Account",
+  "about": "About",
+  "version": "Version",
+  "notLoggedIn": "Not logged in",
+  "loggedInAs": "Logged in as {email}",
+  "@loggedInAs": {
+    "placeholders": {
+      "email": {"type": "String"}
+    }
+  },
+
+  "featuredServices": "Featured Services",
+  "seeAll": "See All",
+  "availability": "Open",
+  "rating": "Rating",
+  "readyToRelax": "Ready to relax?",
+  "bookNowSubtitle": "Book your next spa experience and treat yourself.",
+
+  "massageName": "Relaxing Massage",
+  "massageDesc": "Let the stress melt away with our signature relaxing massage. Expert hands will work through tension points using premium essential oils, leaving you completely rejuvenated and at peace.",
+  "facialName": "Facial Treatment",
+  "facialDesc": "Reveal your skin's natural radiance with our luxurious facial treatment. Using premium products and advanced techniques including jade roller therapy, this treatment deeply cleanses, hydrates and revitalizes.",
+  "hammamName": "Hammam",
+  "hammamDesc": "Experience the centuries-old tradition of the Moroccan hammam. Steam, black soap, and exfoliation come together in this purifying ritual that leaves your skin silky smooth and your mind deeply relaxed.",
+  "manicureName": "Manicure",
+  "manicureDesc": "Treat your hands to the ultimate pampering experience. Our manicure includes nail shaping, cuticle care, a relaxing hand massage, and a flawless polish application in the color of your choice."
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235256415647",
+    "project_id": "salondespa-app",
+    "storage_bucket": "salondespa-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235256415647:android:9b3484bd197e638b92a9aa",
+        "android_client_info": {
+          "package_name": "com.example.salondespa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAouZdhZLpmEKtmR5fy0ifugfYHm0-3zhc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
